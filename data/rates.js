@@ -1,12 +1,12 @@
 /* Создаётся автоматически: node update-rates.mjs — вручную не править. */
 window.IPL_RATES = {
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T23:38:34.808Z",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T22:55:08.194Z",
   "items": {
     "usdkzt": {
       "value": 459.1,
-      "changePct": 0.41,
-      "date": "2026-12-05",
+      "changePct": 0,
+      "date": "2026-12-06",
       "source": "Национальный банк РК"
     },
     "gold": {
@@ -16,9 +16,9 @@ window.IPL_RATES = {
       "source": "LBMA Gold Price PM"
     },
     "copper": {
-      "value": 12276.5,
-      "changePct": -0.16,
-      "date": "2026-12-03",
+      "value": 12106.5,
+      "changePct": -1.38,
+      "date": "2026-12-04",
       "source": "LME Copper Cash-Settlement"
     }
   }
