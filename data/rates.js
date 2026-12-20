@@ -1,12 +1,12 @@
 /* Создаётся автоматически: node update-rates.mjs — вручную не править. */
 window.IPL_RATES = {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T20:01:24.928Z",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T20:28:12.585Z",
   "items": {
     "usdkzt": {
       "value": 463.02,
       "changePct": 0,
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "source": "Национальный банк РК"
     },
     "gold": {
