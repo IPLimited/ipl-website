@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T21:49:36.449Z",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T21:50:02.816Z",
   "items": {
     "usdkzt": {
-      "value": 461.66,
-      "changePct": -0.52,
-      "date": "2026-12-24",
+      "value": 459.23,
+      "changePct": -0.53,
+      "date": "2026-12-25",
       "source": "Национальный банк РК"
     },
     "gold": {
@@ -15,9 +15,9 @@
       "source": "LBMA Gold Price PM"
     },
     "copper": {
-      "value": 11858,
-      "changePct": -0.86,
-      "date": "2026-12-22",
+      "value": 11843,
+      "changePct": -0.13,
+      "date": "2026-12-23",
       "source": "LME Copper Cash-Settlement"
     }
   }
